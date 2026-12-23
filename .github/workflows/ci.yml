@@ -14,3 +14,8 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: pytest -q
       - run: quayside evaluate examples/emails_final.json
+      - name: figures match the code
+        if: matrix.python == '3.12'
+        run: |
+          python examples/make_figures.py
+          git diff --exit-code -- docs/figures

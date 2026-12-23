@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="334" viewBox="0 0 820 334" role="img" aria-label="Adoption by team" font-family='system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'>
+<title>Adoption by team</title>
+<rect width="820" height="334" rx="8" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Adoption by team, last four weeks: one team tried it and stopped</text>
+<text x="24" y="52" font-size="12" fill="#666666" text-anchor="start">Share of the team&#x27;s headcount. Shown by team only; teams under five people are hidden so nobody can be singled out.</text>
+<rect x="170" y="68" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="188" y="78" font-size="12" fill="#666666" text-anchor="start">tried it at least once</text>
+<rect x="370" y="68" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="388" y="78" font-size="12" fill="#666666" text-anchor="start">used it in 3 of 4 weeks</text>
+<text x="170" y="304" font-size="11" fill="#666666" text-anchor="middle">0%</text>
+<text x="242" y="304" font-size="11" fill="#666666" text-anchor="middle">20%</text>
+<text x="314" y="304" font-size="11" fill="#666666" text-anchor="middle">40%</text>
+<text x="386" y="304" font-size="11" fill="#666666" text-anchor="middle">60%</text>
+<text x="458" y="304" font-size="11" fill="#666666" text-anchor="middle">80%</text>
+<text x="530" y="304" font-size="11" fill="#666666" text-anchor="middle">100%</text>
+<text x="570" y="92" font-size="12" fill="#191919" text-anchor="start" font-weight="600">Next step</text>
+<text x="318" y="320" font-size="11" fill="#666666" text-anchor="start">40%: below this, the next step changes</text>
+<text x="158" y="120" font-size="12" fill="#191919" text-anchor="end">Factory planning</text>
+<text x="158" y="135" font-size="11" fill="#666666" text-anchor="end">30 people</text>
+<line x1="170" y1="104" x2="170" y2="150" stroke="#e7e7e7"/>
+<line x1="242" y1="104" x2="242" y2="150" stroke="#e7e7e7"/>
+<line x1="314" y1="104" x2="314" y2="150" stroke="#e7e7e7"/>
+<line x1="386" y1="104" x2="386" y2="150" stroke="#e7e7e7"/>
+<line x1="458" y1="104" x2="458" y2="150" stroke="#e7e7e7"/>
+<line x1="530" y1="104" x2="530" y2="150" stroke="#e7e7e7"/>
+<line x1="314" y1="104" x2="314" y2="150" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g><title>Factory planning: tried 17%</title><path d="M170,108 h56 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-56 Z" fill="#257de0"/></g>
+<text x="236" y="119" font-size="11" fill="#191919" text-anchor="start">17%</text>
+<g><title>Factory planning: regular 7%</title><path d="M170,124 h20 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-20 Z" fill="#f47230"/></g>
+<text x="200" y="135" font-size="11" fill="#191919" text-anchor="start">7%</text>
+<text x="570" y="126" font-size="12" fill="#191919" text-anchor="start">sit with them, automate one disliked task</text>
+<text x="158" y="166" font-size="12" fill="#191919" text-anchor="end">Regional office</text>
+<text x="158" y="181" font-size="11" fill="#666666" text-anchor="end">4 people</text>
+<text x="174" y="172" font-size="12" fill="#666666" text-anchor="start">hidden: fewer than five people</text>
+<text x="158" y="212" font-size="12" fill="#191919" text-anchor="end">Service sales</text>
+<text x="158" y="227" font-size="11" fill="#666666" text-anchor="end">24 people</text>
+<line x1="170" y1="196" x2="170" y2="242" stroke="#e7e7e7"/>
+<line x1="242" y1="196" x2="242" y2="242" stroke="#e7e7e7"/>
+<line x1="314" y1="196" x2="314" y2="242" stroke="#e7e7e7"/>
+<line x1="386" y1="196" x2="386" y2="242" stroke="#e7e7e7"/>
+<line x1="458" y1="196" x2="458" y2="242" stroke="#e7e7e7"/>
+<line x1="530" y1="196" x2="530" y2="242" stroke="#e7e7e7"/>
+<line x1="314" y1="196" x2="314" y2="242" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g><title>Service sales: tried 88%</title><path d="M170,200 h311 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-311 Z" fill="#257de0"/></g>
+<text x="491" y="211" font-size="11" fill="#191919" text-anchor="start">88%</text>
+<g><title>Service sales: regular 71%</title><path d="M170,216 h251 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-251 Z" fill="#f47230"/></g>
+<text x="431" y="227" font-size="11" fill="#191919" text-anchor="start">71%</text>
+<text x="570" y="218" font-size="12" fill="#191919" text-anchor="start">give them builder access</text>
+<text x="158" y="258" font-size="12" fill="#191919" text-anchor="end">Supply chain</text>
+<text x="158" y="273" font-size="11" fill="#666666" text-anchor="end">40 people</text>
+<line x1="170" y1="242" x2="170" y2="288" stroke="#e7e7e7"/>
+<line x1="242" y1="242" x2="242" y2="288" stroke="#e7e7e7"/>
+<line x1="314" y1="242" x2="314" y2="288" stroke="#e7e7e7"/>
+<line x1="386" y1="242" x2="386" y2="288" stroke="#e7e7e7"/>
+<line x1="458" y1="242" x2="458" y2="288" stroke="#e7e7e7"/>
+<line x1="530" y1="242" x2="530" y2="288" stroke="#e7e7e7"/>
+<line x1="314" y1="242" x2="314" y2="288" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g><title>Supply chain: tried 52%</title><path d="M170,246 h185 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-185 Z" fill="#257de0"/></g>
+<text x="365" y="257" font-size="11" fill="#191919" text-anchor="start">52%</text>
+<g><title>Supply chain: regular 15%</title><path d="M170,262 h50 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-50 Z" fill="#f47230"/></g>
+<text x="230" y="273" font-size="11" fill="#191919" text-anchor="start">15%</text>
+<text x="570" y="264" font-size="12" fill="#191919" text-anchor="start">ask why they stopped, before more training</text>
+</svg>

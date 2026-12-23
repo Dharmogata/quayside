@@ -24,9 +24,13 @@ I scored the tool three times, each time on emails written after the rules were 
 | 30 new emails, first version's approach | 19 | **10** |
 | 30 new emails, final version | 25 | **0** |
 
+![Decision matrices for the 30 final emails: with the rule, 0 wrongly passed on; with it switched off, 10 emails that needed a person are passed on as ready orders](docs/figures/decisions.svg)
+
 The first version found the right part, vessel and date in "please **hold** these 6 lamps until further notice", and passed it on as an order. So the final version follows one rule: **if there is a word it does not understand, a person reads the email.** (The second row is the final version with that rule switched off.)
 
 That safety has a price. Of 8 emails that were complete, it passed on 3 and sent 5 to a person, because of words like "Sirs" or "collect". Those words are listed with each decision, so the people using it can see what to teach it next.
+
+Publishing this repository turned up one more hole of the same kind. Korean particles such as 이 and 가 were accepted as the start of any word, so 이상 ("something is wrong") or 가짜 ("fake") counted as understood, and a complete Korean order ending in "이상합니다." was passed on as ready. The word lists now match particles whole, a test covers both words, and none of the numbers above changed.
 
 ## For managers
 
@@ -35,6 +39,14 @@ That safety has a price. Of 8 emails that were complete, it passed on 3 and sent
 - **Value:** hours saved, with every assumption visible and adjustable. Emails that go to a person count as zero.
 - **Ideas:** each AI idea is sorted into build now, use the global solution, escalate to corporate, legal first, park or stop. EU AI Act dates include the July 2026 changes (Regulation (EU) 2026/1744). It prepares a talk with legal and is not legal advice.
 - **Adoption:** which teams need help and which should be given room. Shown by team only, and hidden for teams under five people.
+
+![Hours saved per month against the assumed minutes per email by hand: 34 hours at the default of 12 minutes, against 51 if every email were decided as labelled](docs/figures/value.svg)
+
+The hours depend on an assumption more than on the tool: from 5 to 63 hours a month as the minutes per email by hand go from 4 to 20. The gap to the orange line is the cost of sending complete orders to a person.
+
+![Adoption by team in the example usage data: service sales uses it, supply chain tried it and stopped, factory planning barely started, the regional office is hidden](docs/figures/adoption.svg)
+
+The figures are drawn from the example data by `python examples/make_figures.py`, and CI fails if they no longer match.
 
 ## Use it
 

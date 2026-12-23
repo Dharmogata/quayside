@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380" role="img" aria-label="Hours saved per month against the assumed manual handling time" font-family='system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'>
+<title>Hours saved per month against the assumed manual handling time</title>
+<rect width="820" height="380" rx="8" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Hours saved depend most on how long an email takes by hand, which was assumed, not measured</text>
+<text x="24" y="52" font-size="12" fill="#666666" text-anchor="start">600 emails a month; approving a ready one takes 2 min, sending a drafted question 3 min; emails for a person save nothing.</text>
+<line x1="70" y1="320" x2="620" y2="320" stroke="#e7e7e7"/>
+<text x="62" y="324" font-size="11" fill="#666666" text-anchor="end">0</text>
+<line x1="70" y1="285.3" x2="620" y2="285.3" stroke="#e7e7e7"/>
+<text x="62" y="289.3" font-size="11" fill="#666666" text-anchor="end">20</text>
+<line x1="70" y1="250.7" x2="620" y2="250.7" stroke="#e7e7e7"/>
+<text x="62" y="254.7" font-size="11" fill="#666666" text-anchor="end">40</text>
+<line x1="70" y1="216" x2="620" y2="216" stroke="#e7e7e7"/>
+<text x="62" y="220" font-size="11" fill="#666666" text-anchor="end">60</text>
+<line x1="70" y1="181.3" x2="620" y2="181.3" stroke="#e7e7e7"/>
+<text x="62" y="185.3" font-size="11" fill="#666666" text-anchor="end">80</text>
+<line x1="70" y1="146.7" x2="620" y2="146.7" stroke="#e7e7e7"/>
+<text x="62" y="150.7" font-size="11" fill="#666666" text-anchor="end">100</text>
+<line x1="70" y1="112" x2="620" y2="112" stroke="#e7e7e7"/>
+<text x="62" y="116" font-size="11" fill="#666666" text-anchor="end">120</text>
+<text x="62" y="100" font-size="11" fill="#666666" text-anchor="start">hours a month</text>
+<text x="70" y="338" font-size="11" fill="#666666" text-anchor="middle">4</text>
+<text x="207.5" y="338" font-size="11" fill="#666666" text-anchor="middle">8</text>
+<text x="345" y="338" font-size="11" fill="#666666" text-anchor="middle">12</text>
+<text x="482.5" y="338" font-size="11" fill="#666666" text-anchor="middle">16</text>
+<text x="620" y="338" font-size="11" fill="#666666" text-anchor="middle">20</text>
+<text x="345" y="356" font-size="11" fill="#666666" text-anchor="middle">minutes to handle one email by hand (assumed)</text>
+<line x1="345" y1="112" x2="345" y2="320" stroke="#c2c2c2" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="351" y="116" font-size="11" fill="#666666" text-anchor="start">README default: 12 min</text>
+<polyline points="70,306.1 104.4,296.9 138.8,287.6 173.1,278.4 207.5,269.2 241.9,259.9 276.2,250.7 310.6,241.4 345,232.2 379.4,222.9 413.8,213.7 448.1,204.4 482.5,195.2 516.9,186 551.2,176.7 585.6,167.5 620,158.2" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<g><title>4 min by hand: 8 hours a month (if every email were decided as labelled)</title><circle cx="70" cy="306.1" r="6" fill="transparent"/></g>
+<g><title>5 min by hand: 13 hours a month (if every email were decided as labelled)</title><circle cx="104.4" cy="296.9" r="6" fill="transparent"/></g>
+<g><title>6 min by hand: 19 hours a month (if every email were decided as labelled)</title><circle cx="138.8" cy="287.6" r="6" fill="transparent"/></g>
+<g><title>7 min by hand: 24 hours a month (if every email were decided as labelled)</title><circle cx="173.1" cy="278.4" r="6" fill="transparent"/></g>
+<g><title>8 min by hand: 29 hours a month (if every email were decided as labelled)</title><circle cx="207.5" cy="269.2" r="6" fill="transparent"/></g>
+<g><title>9 min by hand: 35 hours a month (if every email were decided as labelled)</title><circle cx="241.9" cy="259.9" r="6" fill="transparent"/></g>
+<g><title>10 min by hand: 40 hours a month (if every email were decided as labelled)</title><circle cx="276.2" cy="250.7" r="6" fill="transparent"/></g>
+<g><title>11 min by hand: 45 hours a month (if every email were decided as labelled)</title><circle cx="310.6" cy="241.4" r="6" fill="transparent"/></g>
+<g><title>12 min by hand: 51 hours a month (if every email were decided as labelled)</title><circle cx="345" cy="232.2" r="6" fill="transparent"/></g>
+<g><title>13 min by hand: 56 hours a month (if every email were decided as labelled)</title><circle cx="379.4" cy="222.9" r="6" fill="transparent"/></g>
+<g><title>14 min by hand: 61 hours a month (if every email were decided as labelled)</title><circle cx="413.8" cy="213.7" r="6" fill="transparent"/></g>
+<g><title>15 min by hand: 67 hours a month (if every email were decided as labelled)</title><circle cx="448.1" cy="204.4" r="6" fill="transparent"/></g>
+<g><title>16 min by hand: 72 hours a month (if every email were decided as labelled)</title><circle cx="482.5" cy="195.2" r="6" fill="transparent"/></g>
+<g><title>17 min by hand: 77 hours a month (if every email were decided as labelled)</title><circle cx="516.9" cy="186" r="6" fill="transparent"/></g>
+<g><title>18 min by hand: 83 hours a month (if every email were decided as labelled)</title><circle cx="551.2" cy="176.7" r="6" fill="transparent"/></g>
+<g><title>19 min by hand: 88 hours a month (if every email were decided as labelled)</title><circle cx="585.6" cy="167.5" r="6" fill="transparent"/></g>
+<g><title>20 min by hand: 93 hours a month (if every email were decided as labelled)</title><circle cx="620" cy="158.2" r="6" fill="transparent"/></g>
+<circle cx="345" cy="232.2" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="630" y="162.2" font-size="12" fill="#191919" text-anchor="start" font-weight="600">93 h</text>
+<text x="337" y="223.2" font-size="12" fill="#191919" text-anchor="end">51 h</text>
+<polyline points="70,311.9 104.4,305.6 138.8,299.2 173.1,292.8 207.5,286.5 241.9,280.1 276.2,273.8 310.6,267.4 345,261.1 379.4,254.7 413.8,248.4 448.1,242 482.5,235.6 516.9,229.3 551.2,222.9 585.6,216.6 620,210.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<g><title>4 min by hand: 5 hours a month (final version, as it decides today)</title><circle cx="70" cy="311.9" r="6" fill="transparent"/></g>
+<g><title>5 min by hand: 8 hours a month (final version, as it decides today)</title><circle cx="104.4" cy="305.6" r="6" fill="transparent"/></g>
+<g><title>6 min by hand: 12 hours a month (final version, as it decides today)</title><circle cx="138.8" cy="299.2" r="6" fill="transparent"/></g>
+<g><title>7 min by hand: 16 hours a month (final version, as it decides today)</title><circle cx="173.1" cy="292.8" r="6" fill="transparent"/></g>
+<g><title>8 min by hand: 19 hours a month (final version, as it decides today)</title><circle cx="207.5" cy="286.5" r="6" fill="transparent"/></g>
+<g><title>9 min by hand: 23 hours a month (final version, as it decides today)</title><circle cx="241.9" cy="280.1" r="6" fill="transparent"/></g>
+<g><title>10 min by hand: 27 hours a month (final version, as it decides today)</title><circle cx="276.2" cy="273.8" r="6" fill="transparent"/></g>
+<g><title>11 min by hand: 30 hours a month (final version, as it decides today)</title><circle cx="310.6" cy="267.4" r="6" fill="transparent"/></g>
+<g><title>12 min by hand: 34 hours a month (final version, as it decides today)</title><circle cx="345" cy="261.1" r="6" fill="transparent"/></g>
+<g><title>13 min by hand: 38 hours a month (final version, as it decides today)</title><circle cx="379.4" cy="254.7" r="6" fill="transparent"/></g>
+<g><title>14 min by hand: 41 hours a month (final version, as it decides today)</title><circle cx="413.8" cy="248.4" r="6" fill="transparent"/></g>
+<g><title>15 min by hand: 45 hours a month (final version, as it decides today)</title><circle cx="448.1" cy="242" r="6" fill="transparent"/></g>
+<g><title>16 min by hand: 49 hours a month (final version, as it decides today)</title><circle cx="482.5" cy="235.6" r="6" fill="transparent"/></g>
+<g><title>17 min by hand: 52 hours a month (final version, as it decides today)</title><circle cx="516.9" cy="229.3" r="6" fill="transparent"/></g>
+<g><title>18 min by hand: 56 hours a month (final version, as it decides today)</title><circle cx="551.2" cy="222.9" r="6" fill="transparent"/></g>
+<g><title>19 min by hand: 60 hours a month (final version, as it decides today)</title><circle cx="585.6" cy="216.6" r="6" fill="transparent"/></g>
+<g><title>20 min by hand: 63 hours a month (final version, as it decides today)</title><circle cx="620" cy="210.2" r="6" fill="transparent"/></g>
+<circle cx="345" cy="261.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="630" y="214.2" font-size="12" fill="#191919" text-anchor="start" font-weight="600">63 h</text>
+<text x="337" y="252.1" font-size="12" fill="#191919" text-anchor="end">34 h</text>
+<line x1="70" y1="80" x2="88" y2="80" stroke="#257de0" stroke-width="2.5"/>
+<text x="94" y="84" font-size="12" fill="#666666" text-anchor="start">final version, as it decides today</text>
+<line x1="370" y1="80" x2="388" y2="80" stroke="#f47230" stroke-width="2.5"/>
+<text x="394" y="84" font-size="12" fill="#666666" text-anchor="start">if every email were decided as labelled</text>
+</svg>

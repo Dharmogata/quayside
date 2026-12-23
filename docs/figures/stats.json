@@ -1,0 +1,69 @@
+{
+ "final": {
+  "correct": 25,
+  "cells": {
+   "ready->ready": 3,
+   "ready->ask": 0,
+   "ready->person": 5,
+   "ask->ready": 0,
+   "ask->ask": 8,
+   "ask->person": 0,
+   "person->ready": 0,
+   "person->ask": 0,
+   "person->person": 14
+  }
+ },
+ "rule_off": {
+  "correct": 19,
+  "cells": {
+   "ready->ready": 8,
+   "ready->ask": 0,
+   "ready->person": 0,
+   "ask->ready": 0,
+   "ask->ask": 8,
+   "ask->person": 0,
+   "person->ready": 10,
+   "person->ask": 1,
+   "person->person": 3
+  }
+ },
+ "value": {
+  "hours_per_month_at_12_min": 34.0,
+  "ceiling_at_12_min": 50.7,
+  "range_4_to_20_min": [
+   4.7,
+   63.3
+  ]
+ },
+ "adoption": [
+  {
+   "team": "Factory planning",
+   "people": 30,
+   "hidden": false,
+   "tried": 0.167,
+   "regular": 0.067,
+   "next_step": "sit with the team and automate one task they dislike"
+  },
+  {
+   "team": "Regional office",
+   "people": 4,
+   "hidden": true
+  },
+  {
+   "team": "Service sales",
+   "people": 24,
+   "hidden": false,
+   "tried": 0.875,
+   "regular": 0.708,
+   "next_step": "give them builder access and share what they make"
+  },
+  {
+   "team": "Supply chain",
+   "people": 40,
+   "hidden": false,
+   "tried": 0.525,
+   "regular": 0.15,
+   "next_step": "people tried it and stopped: find out why before training more"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="410" viewBox="0 0 820 410" role="img" aria-label="Decision matrices for the final emails with and without the unknown-word rule" font-family='system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'>
+<title>Decision matrices for the final emails with and without the unknown-word rule</title>
+<rect width="820" height="410" rx="8" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Without the unknown-word rule, 10 of 30 new emails would ship as orders</text>
+<text x="24" y="52" font-size="12" fill="#666666" text-anchor="start">30 emails written after the rules were frozen. Rows: what a person said should happen. Columns: what quayside decided.</text>
+<text x="24" y="68" font-size="12" fill="#666666" text-anchor="start">Red outline: passed on as a ready order when it was not one, the mistake that ships a wrong part.</text>
+<text x="150" y="96" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Final version</text>
+<text x="150" y="114" font-size="12" fill="#666666" text-anchor="start">25 of 30 correct · 0 wrongly passed on</text>
+<text x="181" y="130" font-size="12" fill="#666666" text-anchor="middle">ready</text>
+<text x="245" y="130" font-size="12" fill="#666666" text-anchor="middle">ask</text>
+<text x="309" y="130" font-size="12" fill="#666666" text-anchor="middle">person</text>
+<text x="138" y="171" font-size="12" fill="#666666" text-anchor="end">should be ready</text>
+<g><title>should be ready, decided ready: 3 emails (f03, f04, f08)</title><rect x="150" y="136" width="62" height="62" rx="4" fill="#a9cbf2"/><text x="181" y="173" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">3</text></g>
+<g><title>should be ready, decided ask: 0 emails</title><rect x="214" y="136" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="245" y="173" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be ready, decided person: 5 emails (f01, f02, f05, f06, f07)</title><rect x="278" y="136" width="62" height="62" rx="4" fill="#a9cbf2"/><text x="309" y="173" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">5</text></g>
+<text x="138" y="235" font-size="12" fill="#666666" text-anchor="end">should be ask</text>
+<g><title>should be ask, decided ready: 0 emails</title><rect x="150" y="200" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="181" y="237" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be ask, decided ask: 8 emails (f09, f10, f11, f12, f13, f14, f15, f16)</title><rect x="214" y="200" width="62" height="62" rx="4" fill="#6fa6e9"/><text x="245" y="237" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">8</text></g>
+<g><title>should be ask, decided person: 0 emails</title><rect x="278" y="200" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="309" y="237" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<text x="138" y="299" font-size="12" fill="#666666" text-anchor="end">should be person</text>
+<g><title>should be person, decided ready: 0 emails</title><rect x="150" y="264" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="181" y="301" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be person, decided ask: 0 emails</title><rect x="214" y="264" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="245" y="301" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be person, decided person: 14 emails (f17, f18, f19, f20, f21, f22, f23, f24, f25, f26, f27, f28, f29, f30)</title><rect x="278" y="264" width="62" height="62" rx="4" fill="#1a5bb0"/><text x="309" y="301" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="600">14</text></g>
+<text x="490" y="96" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Same version, rule switched off</text>
+<text x="490" y="114" font-size="12" fill="#dc3c3d" text-anchor="start">19 of 30 correct · 10 wrongly passed on</text>
+<text x="521" y="130" font-size="12" fill="#666666" text-anchor="middle">ready</text>
+<text x="585" y="130" font-size="12" fill="#666666" text-anchor="middle">ask</text>
+<text x="649" y="130" font-size="12" fill="#666666" text-anchor="middle">person</text>
+<g><title>should be ready, decided ready: 8 emails (f01, f02, f03, f04, f05, f06, f07, f08)</title><rect x="490" y="136" width="62" height="62" rx="4" fill="#6fa6e9"/><text x="521" y="173" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">8</text></g>
+<g><title>should be ready, decided ask: 0 emails</title><rect x="554" y="136" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="585" y="173" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be ready, decided person: 0 emails</title><rect x="618" y="136" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="649" y="173" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be ask, decided ready: 0 emails</title><rect x="490" y="200" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="521" y="237" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be ask, decided ask: 8 emails (f09, f10, f11, f12, f13, f14, f15, f16)</title><rect x="554" y="200" width="62" height="62" rx="4" fill="#6fa6e9"/><text x="585" y="237" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">8</text></g>
+<g><title>should be ask, decided person: 0 emails</title><rect x="618" y="200" width="62" height="62" rx="4" fill="#f4f8fd"/><text x="649" y="237" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">0</text></g>
+<g><title>should be person, decided ready: 10 emails (f17, f18, f19, f20, f21, f22, f23, f24, f27, f28)</title><rect x="490" y="264" width="62" height="62" rx="4" fill="#257de0" stroke="#dc3c3d" stroke-width="2.5"/><text x="521" y="301" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="600">10</text></g>
+<g><title>should be person, decided ask: 1 email (f26)</title><rect x="554" y="264" width="62" height="62" rx="4" fill="#d7e6f9"/><text x="585" y="301" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">1</text></g>
+<g><title>should be person, decided person: 3 emails (f25, f29, f30)</title><rect x="618" y="264" width="62" height="62" rx="4" fill="#a9cbf2"/><text x="649" y="301" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">3</text></g>
+<text x="24" y="376" font-size="12" fill="#666666" text-anchor="start">The rule&#x27;s price: 5 of the 8 complete orders also go to a person (first matrix, top row), because of words such as &quot;Sirs&quot; or &quot;collect&quot;.</text>
+<text x="24" y="394" font-size="12" fill="#666666" text-anchor="start">Each is listed with its decision, so the team can see what to teach it next.</text>
+</svg>

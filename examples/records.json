@@ -1,0 +1,163 @@
+{
+ "parts": {
+  "NV-4410-22": {
+   "name": "plate gasket",
+   "aliases": [
+    "plate gaskets",
+    "heat exchanger gasket",
+    "판형 가스켓",
+    "플레이트 가스켓"
+   ],
+   "fits": [
+    "PX-40"
+   ]
+  },
+  "NV-4410-35": {
+   "name": "titanium plate",
+   "aliases": [
+    "titanium plates",
+    "티타늄 플레이트"
+   ],
+   "fits": [
+    "PX-40"
+   ]
+  },
+  "NV-7120-04": {
+   "name": "UV lamp",
+   "aliases": [
+    "UV lamps",
+    "UV 램프"
+   ],
+   "fits": [
+    "BW-250"
+   ]
+  },
+  "NV-7120-11": {
+   "name": "quartz sleeve",
+   "aliases": [
+    "quartz sleeves",
+    "석영관"
+   ],
+   "fits": [
+    "BW-250"
+   ]
+  },
+  "NV-3305-08": {
+   "name": "separator bowl seal",
+   "aliases": [
+    "bowl seal",
+    "bowl seals",
+    "보울 씰"
+   ],
+   "fits": [
+    "SB-9"
+   ]
+  },
+  "NV-3305-19": {
+   "name": "drive belt",
+   "aliases": [
+    "drive belts",
+    "구동 벨트"
+   ],
+   "fits": [
+    "SB-9"
+   ]
+  },
+  "NV-9001-50": {
+   "name": "cleaning kit",
+   "aliases": [
+    "cleaning kits",
+    "세척 키트"
+   ],
+   "fits": [
+    "PX-40",
+    "SB-9"
+   ]
+  }
+ },
+ "vessels": {
+  "2001137": {
+   "name": "Hanbit Pioneer",
+   "equipment": [
+    {
+     "model": "PX-40",
+     "serial": "PX40-1182"
+    },
+    {
+     "model": "BW-250",
+     "serial": "BW250-0317"
+    }
+   ]
+  },
+  "2002480": {
+   "name": "Nordlys Trader",
+   "equipment": [
+    {
+     "model": "PX-40",
+     "serial": "PX40-0954"
+    }
+   ]
+  },
+  "2003719": {
+   "name": "Coral Meridian",
+   "equipment": [
+    {
+     "model": "BW-250",
+     "serial": "BW250-0402"
+    },
+    {
+     "model": "SB-9",
+     "serial": "SB9-0077"
+    }
+   ]
+  },
+  "2004593": {
+   "name": "Dongbaek Star",
+   "equipment": [
+    {
+     "model": "SB-9",
+     "serial": "SB9-0121"
+    },
+    {
+     "model": "PX-40",
+     "serial": "PX40-1310"
+    }
+   ]
+  },
+  "2005626": {
+   "name": "Evening Tern",
+   "equipment": [
+    {
+     "model": "BW-250",
+     "serial": "BW250-0288"
+    }
+   ]
+  }
+ },
+ "ports": {
+  "Busan": [
+   "Pusan",
+   "부산"
+  ],
+  "Ulsan": [
+   "울산"
+  ],
+  "Singapore": [
+   "싱가포르",
+   "싱가폴"
+  ],
+  "Rotterdam": [
+   "로테르담"
+  ],
+  "Shanghai": [
+   "상하이",
+   "상해"
+  ],
+  "Yokohama": [
+   "요코하마"
+  ],
+  "Zhoushan": [
+   "저우산"
+  ]
+ }
+}

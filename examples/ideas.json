@@ -1,0 +1,63 @@
+[
+ {
+  "name": "Complete parts enquiries before handover",
+  "owner": "Service sales",
+  "minutes_saved": 3.4,
+  "tasks_per_month": 600,
+  "build_days": 15
+ },
+ {
+  "name": "Meeting notes and actions",
+  "owner": "Projects",
+  "minutes_saved": 15,
+  "tasks_per_month": 900,
+  "build_days": 5,
+  "global_template": "The group's Copilot meeting recap"
+ },
+ {
+  "name": "Write order changes straight into ERP",
+  "owner": "Supply chain",
+  "minutes_saved": 8,
+  "tasks_per_month": 1200,
+  "build_days": 60,
+  "needs_erp_write": true
+ },
+ {
+  "name": "Rank service engineers for promotion",
+  "owner": "HR",
+  "minutes_saved": 30,
+  "tasks_per_month": 20,
+  "build_days": 20,
+  "personal_data": true,
+  "flags": [
+   "decides_about_staff"
+  ]
+ },
+ {
+  "name": "Detect stressed staff from call audio",
+  "owner": "Operations",
+  "minutes_saved": 5,
+  "tasks_per_month": 400,
+  "build_days": 30,
+  "flags": [
+   "reads_emotions_at_work"
+  ]
+ },
+ {
+  "name": "Answer crew questions from manuals",
+  "owner": "Technical support",
+  "minutes_saved": 10,
+  "tasks_per_month": 300,
+  "build_days": 25,
+  "flags": [
+   "talks_to_outsiders"
+  ]
+ },
+ {
+  "name": "Auto-format internal newsletter",
+  "owner": "Communications",
+  "minutes_saved": 20,
+  "tasks_per_month": 1,
+  "build_days": 10
+ }
+]

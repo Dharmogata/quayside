@@ -1,0 +1,251 @@
+[
+ {
+  "subject": "MV HANBIT PIONEER - spares indent 4471",
+  "received": "2026-12-17",
+  "body": "Good day,\n\nKindly offer best price and lead time for below:\n\n1) NV-7120-04  UV LAMP  12 PCS\n2) NV-7120-11  QUARTZ SLEEVE  12 PCS\n\nETA BUSAN 09 JAN 2027\n\nB.rgds\nPurchasing",
+  "expect": {
+   "decision": "ready",
+   "imo": "2001137",
+   "items": {
+    "NV-7120-04": 12,
+    "NV-7120-11": 12
+   },
+   "port": "Busan",
+   "needed_by": "2027-01-09"
+  },
+  "id": "h01"
+ },
+ {
+  "subject": "Bowl seal",
+  "received": "2026-12-17",
+  "body": "Hi team, two sets of NV-3305-08 for Coral Meridian please. Singapore agent, latest 22 January 2027.",
+  "expect": {
+   "decision": "ready",
+   "imo": "2003719",
+   "items": {
+    "NV-3305-08": 2
+   },
+   "port": "Singapore",
+   "needed_by": "2027-01-22"
+  },
+  "id": "h02"
+ },
+ {
+  "subject": "구매 요청 - Nordlys Trader",
+  "received": "2026-12-17",
+  "body": "수고 많으십니다.\n아래 품목 견적 부탁드립니다.\n\n- NV-4410-22 / 60매\n- NV-9001-50 / 2SET\n\n울산 입항 2027년 1월 8일 예정입니다.\n감사합니다.",
+  "expect": {
+   "decision": "ready",
+   "imo": "2002480",
+   "items": {
+    "NV-4410-22": 60,
+    "NV-9001-50": 2
+   },
+   "port": "Ulsan",
+   "needed_by": "2027-01-08"
+  },
+  "id": "h03"
+ },
+ {
+  "subject": "Fwd: Evening Tern lamps",
+  "received": "2026-12-17",
+  "body": "From: C/E Evening Tern\nPls arrange NV-7120-04 4 pcs, Yokohama, 30 Jan 2027.",
+  "expect": {
+   "decision": "ready",
+   "imo": "2005626",
+   "items": {
+    "NV-7120-04": 4
+   },
+   "port": "Yokohama",
+   "needed_by": "2027-01-30"
+  },
+  "id": "h04"
+ },
+ {
+  "subject": "quotation",
+  "received": "2026-12-17",
+  "body": "Pls quote NV-4410-35 x4 & NV-4410-22 x4, Dongbaek Star, dlvry Shanghai, 15-Jan-2027",
+  "expect": {
+   "decision": "ready",
+   "imo": "2004593",
+   "items": {
+    "NV-4410-35": 4,
+    "NV-4410-22": 4
+   },
+   "port": "Shanghai",
+   "needed_by": "2027-01-15"
+  },
+  "id": "h05"
+ },
+ {
+  "subject": "Dongbaek Star belts",
+  "received": "2026-12-17",
+  "body": "We need the drive belts for the separator again, same as last year. Ship is in Busan on 6 January 2027.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h06"
+ },
+ {
+  "subject": "Coral Meridian",
+  "received": "2026-12-17",
+  "body": "Qty 5 of NV-3305-19 required. Next port not fixed yet, probably end of January.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h07"
+ },
+ {
+  "subject": "RFQ",
+  "received": "2026-12-17",
+  "body": "NV-7120-04 6 pcs Coral Meridian Rotterdam 01.02.2027",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h08"
+ },
+ {
+  "subject": "문의",
+  "received": "2026-12-17",
+  "body": "Coral Meridian호 석영관 10개 싱가포르로 1월 20일까지 가능할까요?",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h09"
+ },
+ {
+  "subject": "Spares",
+  "received": "2026-12-17",
+  "body": "Hello, NV-4410-22, 20 pcs, Busan, 18 January 2027. Vessel name to follow.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h10"
+ },
+ {
+  "subject": "Nordlys Trader",
+  "received": "2026-12-17",
+  "body": "24 pcs plate gasket NV-4410-22 to Rotterdam asap please.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h11"
+ },
+ {
+  "subject": "RFQ Hanbit Pionner",
+  "received": "2026-12-17",
+  "body": "Please quote NV-7120-04 6 pcs for Hanbit Pionner, Busan, 18 January 2027.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h12"
+ },
+ {
+  "subject": "Received wrong items",
+  "received": "2026-12-17",
+  "body": "We ordered NV-7120-04 but got NV-7120-11, 6 pcs. Evening Tern, Busan. Please correct by 5 January 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h13"
+ },
+ {
+  "subject": "Evening Tern UV system",
+  "received": "2026-12-17",
+  "body": "UV lamp alarm keeps coming back after changing NV-7120-04. 2 pcs used. Can a service engineer attend in Busan on 4 January 2027?",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h14"
+ },
+ {
+  "subject": "Oil found under separator",
+  "received": "2026-12-17",
+  "body": "Dongbaek Star: oil dripping under the separator, crew worried. Please send NV-3305-08 1 set to Ulsan by 20 December 2026.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h15"
+ },
+ {
+  "subject": "클레임",
+  "received": "2026-12-17",
+  "body": "지난번 받은 NV-3305-19 구동 벨트 2개가 불량입니다. Coral Meridian, 부산, 1월 10일까지 교체 부탁드립니다.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h16"
+ },
+ {
+  "subject": "Gaskets",
+  "received": "2026-12-17",
+  "body": "IMO 2003719 Nordlys Trader, NV-4410-22 24 pcs, Singapore, 2 February 2027",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h17"
+ },
+ {
+  "subject": "Order confirmation",
+  "received": "2026-12-17",
+  "body": "Please go ahead with your quotation Q-7781 for Hanbit Pioneer. Delivery Busan 12 January 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h18"
+ },
+ {
+  "subject": "Hanbit Pioneer",
+  "received": "2026-12-17",
+  "body": "Pls hold NV-7120-04 6 pcs until further notice, Busan delivery 12 January 2027 is not confirmed.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h19"
+ },
+ {
+  "subject": "見積依頼",
+  "received": "2026-12-17",
+  "body": "Evening Tern向け NV-7120-04 を6個、横浜で1月20日までにお願いします。",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h20"
+ },
+ {
+  "subject": "Price check",
+  "received": "2026-12-17",
+  "body": "What is the list price of NV-9001-50? No vessel yet, just budgeting.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h21"
+ },
+ {
+  "subject": "RE: RE: spares",
+  "received": "2026-12-17",
+  "body": "Yes, correct, please proceed.\n\n> NV-4410-22 24 pcs Hanbit Pioneer Busan 12 January 2027 ?",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "h22"
+ },
+ {
+  "subject": "Hanbit Pioneer dry dock",
+  "received": "2026-12-17",
+  "body": "Dry dock Zhoushan 1 March 2027 to 15 March 2027. NV-4410-22 200 pcs, NV-4410-35 10 pcs needed before docking.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h23"
+ },
+ {
+  "subject": "Nordlys Trader",
+  "received": "2026-12-17",
+  "body": "IMO 2002480\nNV-4410-22 plate gasket (pack of 10) 3 pcs\nRotterdam\n26 January 2027",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "h24"
+ }
+]

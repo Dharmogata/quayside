@@ -1,0 +1,322 @@
+[
+ {
+  "subject": "Requisition HP-2291",
+  "received": "2026-12-21",
+  "body": "Dear Sirs,\nPlease find our requisition for HANBIT PIONEER (IMO: 2001137).\n\nItem 1: NV-4410-22 Plate gasket, qty 48\nItem 2: NV-4410-35 Titanium plate, qty 2\n\nDelivery port: Ulsan\nRequired by: 19 February 2027\n\nKind regards",
+  "expect": {
+   "decision": "ready",
+   "imo": "2001137",
+   "items": {
+    "NV-4410-22": 48,
+    "NV-4410-35": 2
+   },
+   "port": "Ulsan",
+   "needed_by": "2027-02-19"
+  },
+  "id": "f01"
+ },
+ {
+  "subject": "Coral Meridian UV lamps",
+  "received": "2026-12-21",
+  "body": "Hi, could you send eight pcs of NV-7120-04 to Coral Meridian? She calls Zhoushan on 11 Feb 2027. Thanks",
+  "expect": {
+   "decision": "ready",
+   "imo": "2003719",
+   "items": {
+    "NV-7120-04": 8
+   },
+   "port": "Zhoushan",
+   "needed_by": "2027-02-11"
+  },
+  "id": "f02"
+ },
+ {
+  "subject": "부품 요청드립니다",
+  "received": "2026-12-21",
+  "body": "안녕하세요, Dongbaek Star 담당입니다.\nNV-3305-19 구동 벨트 3개 부탁드립니다.\n부산 2월 5일까지 납품 가능할까요?",
+  "expect": {
+   "decision": "ready",
+   "imo": "2004593",
+   "items": {
+    "NV-3305-19": 3
+   },
+   "port": "Busan",
+   "needed_by": "2027-02-05"
+  },
+  "id": "f03"
+ },
+ {
+  "subject": "RFQ - Evening Tern",
+  "received": "2026-12-21",
+  "body": "NV-7120-11 quartz sleeve x 16\nNV-7120-04 UV lamp x 16\nShanghai, 2027/02/14\nEvening Tern",
+  "expect": {
+   "decision": "ready",
+   "imo": "2005626",
+   "items": {
+    "NV-7120-11": 16,
+    "NV-7120-04": 16
+   },
+   "port": "Shanghai",
+   "needed_by": "2027-02-14"
+  },
+  "id": "f04"
+ },
+ {
+  "subject": "Nordlys Trader cleaning kits",
+  "received": "2026-12-21",
+  "body": "Good afternoon, we require 3 units NV-9001-50 for Nordlys Trader. ETA Yokohama 8th March 2027.",
+  "expect": {
+   "decision": "ready",
+   "imo": "2002480",
+   "items": {
+    "NV-9001-50": 3
+   },
+   "port": "Yokohama",
+   "needed_by": "2027-03-08"
+  },
+  "id": "f05"
+ },
+ {
+  "subject": "견적 요청의 건",
+  "received": "2026-12-21",
+  "body": "수신: 영업팀\n\nHanbit Pioneer (IMO 2001137)\nNV-7120-11 석영관 12개\n싱가포르 / 2027-02-20\n\n견적 회신 바랍니다.",
+  "expect": {
+   "decision": "ready",
+   "imo": "2001137",
+   "items": {
+    "NV-7120-11": 12
+   },
+   "port": "Singapore",
+   "needed_by": "2027-02-20"
+  },
+  "id": "f06"
+ },
+ {
+  "subject": "Spare parts",
+  "received": "2026-12-21",
+  "body": "Dear team, for our vessel Dongbaek Star we would like to purchase one set NV-3305-08. She will be in Singapore on 25 February 2027 and the agent will collect.",
+  "expect": {
+   "decision": "ready",
+   "imo": "2004593",
+   "items": {
+    "NV-3305-08": 1
+   },
+   "port": "Singapore",
+   "needed_by": "2027-02-25"
+  },
+  "id": "f07"
+ },
+ {
+  "subject": "Quote please",
+  "received": "2026-12-21",
+  "body": "Hanbit Pioneer. NV-4410-22 x 36. Rotterdam. 1 April 2027.",
+  "expect": {
+   "decision": "ready",
+   "imo": "2001137",
+   "items": {
+    "NV-4410-22": 36
+   },
+   "port": "Rotterdam",
+   "needed_by": "2027-04-01"
+  },
+  "id": "f08"
+ },
+ {
+  "subject": "Quote",
+  "received": "2026-12-21",
+  "body": "Please quote NV-7120-04, 4 pcs, Evening Tern, Busan 05/02/2027",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f09"
+ },
+ {
+  "subject": "Nordlys Trader",
+  "received": "2026-12-21",
+  "body": "Please send plate gaskets to Rotterdam by 10 February 2027.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f10"
+ },
+ {
+  "subject": "NV-3305-19",
+  "received": "2026-12-21",
+  "body": "Need 2 pcs in Yokohama by 12 February 2027 please.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f11"
+ },
+ {
+  "subject": "부품 문의",
+  "received": "2026-12-21",
+  "body": "Coral Meridian NV-7120-04 견적 부탁드립니다.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f12"
+ },
+ {
+  "subject": "RFQ",
+  "received": "2026-12-21",
+  "body": "IMO 2003718, NV-7120-11 6 pcs, Shanghai, 9 February 2027.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f13"
+ },
+ {
+  "subject": "Dongbaek Star parts",
+  "received": "2026-12-21",
+  "body": "Hi, please quote NV-9001-50 for Dongbaek Star, Busan, 18 February 2027",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f14"
+ },
+ {
+  "subject": "Evening Tern",
+  "received": "2026-12-21",
+  "body": "6 pcs NV-7120-04, delivery Busan or Ulsan, 22 February 2027",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f15"
+ },
+ {
+  "subject": "RFQ",
+  "received": "2026-12-21",
+  "body": "Good day, Hanbit Pioneer needs NV-7120-04 6 pcs in Busan.",
+  "expect": {
+   "decision": "ask"
+  },
+  "id": "f16"
+ },
+ {
+  "subject": "Separator noise",
+  "received": "2026-12-21",
+  "body": "Dongbaek Star: strong vibration on the separator after the last overhaul. Please send NV-3305-19 1 pcs to Busan by 28 December 2026 and advise if safe to run.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f17"
+ },
+ {
+  "subject": "고장",
+  "received": "2026-12-21",
+  "body": "Hanbit Pioneer 열교환기 고장입니다. NV-4410-22 24개 부산 12월 28일까지 필요합니다.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f18"
+ },
+ {
+  "subject": "Quotation too high",
+  "received": "2026-12-21",
+  "body": "Your price for NV-4410-22 24 pcs, Nordlys Trader, Rotterdam 20 January 2027 is above budget. Can you do 10% better?",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f19"
+ },
+ {
+  "subject": "Change of port",
+  "received": "2026-12-21",
+  "body": "NV-7120-04 6 pcs Evening Tern: vessel diverted, now Yokohama 30 January 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f20"
+ },
+ {
+  "subject": "Return",
+  "received": "2026-12-21",
+  "body": "Evening Tern would like to return NV-7120-11 4 pcs unused, Busan 15 January 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f21"
+ },
+ {
+  "subject": "Compatible?",
+  "received": "2026-12-21",
+  "body": "Will NV-4410-35 2 pcs also work on Hanbit Pioneer? Busan 15 January 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f22"
+ },
+ {
+  "subject": "Free of charge",
+  "received": "2026-12-21",
+  "body": "Please send NV-7120-04 2 pcs free of charge for Coral Meridian as agreed with Mr Olsen, Singapore 20 January 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f23"
+ },
+ {
+  "subject": "Partial delivery",
+  "received": "2026-12-21",
+  "body": "Coral Meridian: only 4 pcs NV-3305-08 arrived out of 10 pcs. Send the rest to Singapore by 20 January 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f24"
+ },
+ {
+  "subject": "Quote",
+  "received": "2026-12-21",
+  "body": "NV-4410-22 24 pcs for Baltic Heron IMO 2006723, Rotterdam, 10 February 2027",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f25"
+ },
+ {
+  "subject": "Bitte um Angebot",
+  "received": "2026-12-21",
+  "body": "Bitte 6 Stück NV-7120-04 für Evening Tern nach Rotterdam bis 10 Februar 2027 liefern.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f26"
+ },
+ {
+  "subject": "Non-original parts",
+  "received": "2026-12-21",
+  "body": "Do you accept non-original NV-7120-04 6 pcs on Evening Tern in Busan 10 February 2027?",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f27"
+ },
+ {
+  "subject": "Ownership",
+  "received": "2026-12-21",
+  "body": "Nordlys Trader was sold. NV-4410-22 24 pcs should go to new owner, Busan 10 February 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f28"
+ },
+ {
+  "subject": "Unsubscribe",
+  "received": "2026-12-21",
+  "body": "Please remove me from your mailing list.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f29"
+ },
+ {
+  "subject": "NV-8888-01",
+  "received": "2026-12-21",
+  "body": "Please quote NV-8888-01 2 pcs for Evening Tern, Busan, 10 February 2027.",
+  "expect": {
+   "decision": "person"
+  },
+  "id": "f30"
+ }
+]

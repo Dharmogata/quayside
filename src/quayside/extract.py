@@ -38,27 +38,12 @@ port possible price prices purchase purchasing qty quantity quotation quote re r
 requires request requirement requirements requisition rfq rgds send ship shipping soon spare spares supply team
 thank thanks that the these this time to us v vessel vessels we will with would you your also afternoon address
 following list per only just new both each department dept technical superintendent manager date fwd fw""".split())
-PLAIN_KO = tuple("""안녕 수고 감사 부탁 견적 요청 문의 드립 드리 합니 입니 아래 품목 부품 선박 납품 납기 필요 입항 예정 담당 구매 수량
+# Word starts. Particles are matched whole (PARTICLES_KO): as starts, "이" or "가" would
+# also pass 이상 or 가짜, words a person must read.
+PLAIN_KO = tuple("""안녕 수고 많으 감사 부탁 견적 요청 문의 드립 드리 합니 입니 아래 품목 부품 선박 납품 납기 필요 입항 예정 담당 구매 수량
 번호 항구 주세요 주시 바랍 가능 호선 확인 당사 저희 보내 공급""".split())
 PARTICLES_KO = set("""에서 으로 이고 이며 그리고 및 까지 일까지 항에 항으로 항까지 해주 해 를 을 은 는 이 가 의 에 로 도 와 과 호 호에 호는
 호의""".split())
-MONTH_WORDS = {*MONTHS, "sept", *("january february march april june july august september october "
-                                  "november december").split()}
-HISTORY = re.compile(r"^\s*(?:-{2,}\s*original message|from:.*|on .+ wrote:|-{2,}\s*원본 메일)", re.I)
-
-# Everyday words of a plain parts request. Anything outside this list, the records and
-# the fields above is a word we did not understand, and then a person reads the email.
-PLAIN = set("""a about above agent all an and any are arrange as asap at b be before below best better by c calls can
-captain ce chief confirm could day days dear deliver delivered delivery details dlvry due e earliest eng engineer
-enquiry eta etd find following for from g good greetings have hello hi i if imo in indent inquiry is item items
-kind kindly latest lead m many morning mv my need needed needs next no of offer on or order our parts please pls po
-port possible price prices purchase purchasing qty quantity quotation quote re ref reference regards required
-requires request requirement requirements requisition rfq rgds send ship shipping soon spare spares supply team
-thank thanks that the these this time to us v vessel vessels we will with would you your also afternoon address
-following list per only just new both each department dept technical superintendent manager date fwd fw""".split())
-PLAIN_KO = tuple("""안녕 수고 감사 부탁 견적 요청 문의 드립 드리 합니다 입니다 아래 품목 부품 선박 납품 납기 필요 까지 입항 예정
-담당 구매 수량 번호 항구 항에 항으로 항까지 주세요 주시 바랍 가능 호선 에서 으로 이고 이며 그리고 및 많으 확인 당사 저희 해주 해 를 을 은 는 이 가 의
-에 로 도 와 과""".split())
 STOP = {
     "possible safety issue": r"\bleak|\bfire\b|smoke|blackout|explosion|injur|overpressure|누유|누출|화재|연기|폭발|부상",
     "not a parts request": r"\bcancel|complain|warranty|\bclaim\b|refund|wrong part|invoice|취소|클레임|환불|보증|오배송|계산서",

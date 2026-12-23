@@ -164,3 +164,11 @@ def test_teams_card_and_report(tmp_path, capsys, monkeypatch):
     assert cli.main(["report", "--out", str(tmp_path / "r.html")]) == 0
     assert "0 of 30" in (tmp_path / "r.html").read_text()
     assert cli.main(["evaluate", "examples/emails_final.json"]) == 0
+
+
+@pytest.mark.parametrize("extra", ["이상합니다.", "이거 가짜예요."])
+def test_a_worrying_korean_word_is_not_passed_on(extra):
+    email = mail("Dongbaek Star NV-3305-19 구동 벨트 3개 부탁드립니다.\n부산 2월 5일까지 납품 가능할까요?")
+    assert process(email, R).decision == "ready"
+    email["body"] += "\n" + extra
+    assert process(email, R).decision == "person"
